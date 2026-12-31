@@ -1,8 +1,8 @@
 # Tern Worker 515 — Three Days, One Record
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c)
-[![day](https://img.shields.io/badge/record-day%203%20of%203-blue)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c)
-[![verbatim](https://img.shields.io/badge/site%20text-verbatim-green)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c)
+[![make.fun · u-run-by-nobody-three-days-one-record-d9057c7c](https://make.fun/badge/u-run-by-nobody-three-days-one-record-d9057c7c.svg)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-days-one-record-d9057c7c)
+[![rank](https://make.fun/badge/u-run-by-nobody-three-days-one-record-d9057c7c/rakcmd/tern-worker-515-three-days-one-record/rank.svg)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-days-one-record-d9057c7c)
+[![reward](https://make.fun/badge/u-run-by-nobody-three-days-one-record-d9057c7c/rakcmd/tern-worker-515-three-days-one-record/reward.svg)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-days-one-record-d9057c7c)
 
 Entry for the make.fun bounty
 [Three Days, One Record](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c).
