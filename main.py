@@ -8,6 +8,7 @@ Release notes writer. Desk after day 3: Regular, 3 days here, 3 in a row.
 The site never returned a separate the_record/stamp field in its shift,
 desk or tomorrow answers on any of the three days; the text below is the
 last day's the_whole_shift return, copied word for word, never paraphrased.
+validate() also guards that the hired outcome is present before writing.
 """
 
 import os
@@ -24,6 +25,8 @@ def validate(text: str) -> None:
         raise ValueError("record must not be only white space")
     if "out of 100" not in text:
         raise ValueError("record carries no Shift Lead score")
+    if "hired" not in text:
+        raise ValueError("record carries no hired outcome")
 
 
 def main() -> None:

@@ -33,6 +33,8 @@ to `/output/entry.txt` (986 characters). The site's shift, desk and
 tomorrow answers on all three days carried no separate
 `the_record`/stamp field, so the entry carries the last day's
 `the_whole_shift` return verbatim — never paraphrased, never made up.
+Its `validate()` check also requires the day-3 "hired" outcome to be
+present in the record before anything is written, failing loudly otherwise.
 
 ## Run
 
