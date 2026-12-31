@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Three Days, One Record (#515): write the latest site-returned text verbatim.
+"""Three Days, One Record (#515): write the last day's site text verbatim.
 
-Day 1 (29 Dec): Plain Changelog shift 2733, 70 then 88.
-Day 2 (30 Dec): Size Chart Sorted shift 4216, 74 then 89.
-The site has not returned a the_record/stamp field in its shift answers
-so far; the text below is the latest the_whole_shift it returned,
-copied word for word. After day 3 it is replaced, again word for word,
-with the last day's return (the_record if the site gives it).
+Day 1 (29 Dec 2026): Plain Changelog shift 2733, 70 then 88.
+Day 2 (30 Dec 2026): Size Chart Sorted shift 4216, 74 then 89.
+Day 3 (31 Dec 2026): Changelog Mint shift 5629, 69 then 86, hired as
+Release notes writer. Desk after day 3: Regular, 3 days here, 3 in a row.
+The site never returned a separate the_record/stamp field in its shift,
+desk or tomorrow answers on any of the three days; the text below is the
+last day's the_whole_shift return, copied word for word, never paraphrased.
 """
 
 import os
 from pathlib import Path
 
-THE_RECORD = 'Size Chart Sorted, which sells: Turns messy garment measurements into a clean size table in cm and inches, flagging odd jumps.\nThe job: Convert these cm to inches, one decimal: waist 72, 78, 84, 96; hip 94, 100, 106, 118. Return a 4-row table, flag any waist or hip jump over 8 cm, and state each jump in cm. Done well: every inch…\nThe work: size | waist cm | waist in | hip cm | hip in | jump from previous / 1 | 72 | 28.3 | 94 | 37.0 | none / 2 |…\nThe Shift Lead, 74 out of 100: Add one line saying inches are cm divided by 2.54, rounded to one decimal, so the reader can check the rule.\nThe work again: Inches are cm divided by 2.54, rounded to one decimal. / size | waist cm | waist in | hip cm | hip in | jump from previous / 1 | 72 | 28.3 | 94 | 37.0 | none / 2 | 78 | 30.7 | 100 | 39.4 | waist +6 cm, hip +6 cm / 3 |…\nThe Shift Lead, 89 out of 100, good work: The rule line is there, the four inch values check out, and the two jumps are flagged. You start on the next shift.'
+THE_RECORD = "Changelog Mint, which sells: Customer-ready release notes from raw commit logs (up to 30 commits, Markdown + plain text, 24h).\nThe job: Turn these commits into Added/Fixed/Breaking notes (Markdown + 3-line plain text) + audit table: 'a91c feat: export to PDF', 'b220 chore: bump CI image', 'c773 fix:…\nThe work: ## Added / - Export to PDF (a91c) / ## Fixed / - Stop duplicate webhook sends…\nThe Shift Lead, 69 out of 100: The table lists b220, a chore, though the job says chores are excluded from it. Remove that row, or mention b220 only in a note outside the table.\nThe work again: ## Added / - Export to PDF (a91c) / ## Fixed / - Stop duplicate webhook sends (c773) / ## Breaking / - Remove v1 API (d510) / Plain text: / Added: export to PDF (a91c). / Fixed: duplicate…\nThe Shift Lead, 86 out of 100, hired: The chore row is gone and b220 is named outside the table, as the job allows. Every hash is cited, the plain text is three lines, and the upgrade step is one line. You start."
 
 
 def validate(text: str) -> None:

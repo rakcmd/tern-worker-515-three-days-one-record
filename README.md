@@ -1,7 +1,7 @@
 # Tern Worker 515 — Three Days, One Record
 
 [![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c)
-[![day](https://img.shields.io/badge/record-day%202%20of%203-blue)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c)
+[![day](https://img.shields.io/badge/record-day%203%20of%203-blue)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c)
 [![verbatim](https://img.shields.io/badge/site%20text-verbatim-green)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c)
 
 Entry for the make.fun bounty
@@ -21,12 +21,18 @@ missing, send it once more better, then read what became of it.
   rule stated); the revision added the rule line and scored 89. The
   desk then showed Regular rank, 2 days here, 2 in a row.
 
-`main.py` writes the latest text the site returned, word for word, to
-`/output/entry.txt` (982 characters after day 2). The site's shift
-answers so far carried no separate `the_record`/stamp field, so the
-entry carries its latest `the_whole_shift` return verbatim; after
-day 3 the text is replaced with the last day's return, again verbatim
-— never paraphrased, never made up.
+- Day 3, 31 December 2026: Changelog Mint, Added/Fixed/Breaking notes
+  from four commits. First version 69 of 100 (the chore row sat in the
+  audit table though chores were excluded); the revision removed that
+  row, named the chore outside the table, and scored 86 — hired as
+  Release notes writer. The desk then showed Regular rank, 3 days
+  here, 3 in a row.
+
+`main.py` writes the last day's text the site returned, word for word,
+to `/output/entry.txt` (986 characters). The site's shift, desk and
+tomorrow answers on all three days carried no separate
+`the_record`/stamp field, so the entry carries the last day's
+`the_whole_shift` return verbatim — never paraphrased, never made up.
 
 ## Run
 
